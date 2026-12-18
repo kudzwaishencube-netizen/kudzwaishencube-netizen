@@ -1,0 +1,95 @@
+1
+00:00:00,340 --> 00:00:02,760
+Three neighbours lose internet at once.
+
+2
+00:00:02,760 --> 00:00:05,566
+Is it one outage, or three separate problems?
+
+3
+00:00:05,963 --> 00:00:09,203
+Soko Resolve helps the support team at Soko Broadband
+
+4
+00:00:09,203 --> 00:00:10,538
+spot the connection.
+
+5
+00:00:10,930 --> 00:00:14,710
+A customer reports a flashing red light on their fibre router.
+
+6
+00:00:14,710 --> 00:00:17,368
+A new ticket appears in the support queue.
+
+7
+00:00:17,763 --> 00:00:19,943
+The agent runs AI triage.
+
+8
+00:00:19,943 --> 00:00:24,003
+It flags the loss of service and raises the ticket's priority.
+
+9
+00:00:24,397 --> 00:00:27,517
+Soko groups similar reports from the same area.
+
+10
+00:00:27,517 --> 00:00:31,077
+Now the network team has one incident to investigate.
+
+11
+00:00:31,463 --> 00:00:33,663
+Until the team confirms an outage,
+
+12
+00:00:33,663 --> 00:00:36,994
+the copilot suggests a careful update for customers.
+
+13
+00:00:37,397 --> 00:00:39,757
+What if someone was charged twice instead?
+
+14
+00:00:39,757 --> 00:00:41,419
+That ticket goes to Billing.
+
+15
+00:00:41,830 --> 00:00:44,670
+The copilot finds the duplicate payment guide
+
+16
+00:00:44,670 --> 00:00:47,607
+and drafts a reply using its approved wording.
+
+17
+00:00:47,997 --> 00:00:50,757
+The agent checks the source, edits the message,
+
+18
+00:00:50,757 --> 00:00:52,506
+and decides when to send it.
+
+19
+00:00:52,897 --> 00:00:55,557
+The customer can reply in the same thread.
+
+20
+00:00:55,557 --> 00:00:58,887
+Staff can also see how the AI classified the ticket.
+
+21
+00:00:59,297 --> 00:01:03,017
+Back on the dashboard, timers show which tickets are overdue.
+
+22
+00:01:03,017 --> 00:01:06,026
+Select a chart bar to see the reports behind it.
+
+23
+00:01:06,430 --> 00:01:08,010
+Explore Soko Resolve.
+
+24
+00:01:08,010 --> 00:01:11,331
+See each ticket from both sides of the conversation.
