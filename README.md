@@ -37,6 +37,6 @@ Built with LangChain, Gemini, FastAPI, PostgreSQL and Next.js. The public walkth
 
 ### 📫 How to Reach Me
 
-- **Email:** [kudzwaishencubel@gmail.com](mailto:kudzwaishencube@gmail.com)
+- **Email:** [kudzwaishencube@gmail.com](mailto:kudzwaishencube@gmail.com)
 - **LinkedIn:** [https://www.linkedin.com/in/kudzwaishe-ncube-259b16381/](https://www.linkedin.com/in/kudzwaishe-ncube-259b16381/)
 - **Hugging Face:** [https://huggingface.co/kudzwaishe](https://huggingface.co/kudzwaishe)
